@@ -4,31 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Questionnaire à l'aveugle — présidentielle 2027</title>
-<meta name="description" content="34 mesures réellement proposées pour 2027, sans aucun nom ni parti pendant le questionnaire. Répondez aux idées, découvrez ensuite quels candidats en sont les plus proches.">
-<meta name="author" content="">
+<meta name="description" content="46 mesures réellement proposées pour 2027, sans aucun nom ni parti pendant le questionnaire. Répondez aux idées, découvrez ensuite quels candidats en sont les plus proches.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Questionnaire à l'aveugle — présidentielle 2027">
-<meta property="og:description" content="34 mesures réellement proposées, sans aucun nom ni parti pendant le questionnaire. Jugez les idées, découvrez ensuite quels candidats en sont les plus proches.">
+<meta property="og:description" content="46 mesures réellement proposées, sans aucun nom ni parti pendant le questionnaire. Jugez les idées, découvrez ensuite quels candidats en sont les plus proches.">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Questionnaire à l'aveugle — présidentielle 2027">
-<meta name="twitter:description" content="34 mesures réellement proposées, sans aucun nom ni parti pendant le questionnaire.">
+<meta name="twitter:description" content="46 mesures réellement proposées, sans aucun nom ni parti pendant le questionnaire.">
 <meta name="robots" content="index, follow">
 <style>
   :root{
     --ink:#16181d; --ink2:#4a505c; --ink3:#767d8c;
     --bg:#f7f6f3; --card:#ffffff; --line:#e3e1db;
     --accent:#2f5d50; --accent-soft:#e8efec;
-    --warm:#8a5a2b;
     --radius:14px;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
-  body{
-    background:var(--bg); color:var(--ink);
+  body{background:var(--bg);color:var(--ink);
     font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.55; -webkit-font-smoothing:antialiased;
-  }
+    line-height:1.55;-webkit-font-smoothing:antialiased}
   .wrap{max-width:720px;margin:0 auto;padding:20px 16px 72px}
   h1{font-size:1.5rem;line-height:1.25;margin:0 0 8px;letter-spacing:-.02em}
   h2{font-size:1.15rem;margin:28px 0 10px;letter-spacing:-.01em}
@@ -39,19 +35,13 @@
     color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:4px 10px;font-weight:600}
   .muted{color:var(--ink3);font-size:.84rem}
   button{font:inherit;cursor:pointer}
-  .btn{
-    display:block;width:100%;text-align:left;background:var(--card);
+  .btn{display:block;width:100%;text-align:left;background:var(--card);
     border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:8px 0;
-    color:var(--ink);transition:border-color .12s,background .12s;
-  }
+    color:var(--ink);transition:border-color .12s,background .12s}
   .btn:hover{border-color:var(--accent)}
   .btn.sel{border-color:var(--accent);background:var(--accent-soft)}
-  .btn.ghost{text-align:center;color:var(--ink2)}
-  .primary{
-    display:block;width:100%;text-align:center;background:var(--accent);color:#fff;
-    border:none;border-radius:12px;padding:14px;font-weight:600;margin-top:14px
-  }
-  .primary[disabled]{opacity:.35;cursor:not-allowed}
+  .primary{display:block;width:100%;text-align:center;background:var(--accent);color:#fff;
+    border:none;border-radius:12px;padding:14px;font-weight:600;margin-top:14px}
   .bar{height:5px;background:var(--line);border-radius:999px;overflow:hidden;margin:14px 0 6px}
   .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
   .q{font-size:1.18rem;line-height:1.35;margin:6px 0 4px;font-weight:600;letter-spacing:-.01em}
@@ -72,8 +62,8 @@
   details{border-top:1px solid var(--line);padding:12px 0}
   details summary{cursor:pointer;font-weight:600;font-size:.95rem;list-style:none}
   details summary::-webkit-details-marker{display:none}
-  details summary::before{content:"＋  ";color:var(--accent);font-weight:700}
-  details[open] summary::before{content:"−  "}
+  details summary::before{content:"\FF0B  ";color:var(--accent);font-weight:700}
+  details[open] summary::before{content:"\2212  "}
   .pos{display:flex;gap:10px;padding:7px 0;font-size:.9rem;align-items:baseline}
   .pos .nm{flex:1}
   .tag{font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
@@ -83,43 +73,43 @@
   .t-nd{background:#f3f3f3;color:#8c8c8c}
   .note{font-size:.84rem;color:var(--ink3);margin-top:2px}
   footer{margin-top:28px;font-size:.82rem;color:var(--ink3)}
-  footer a{color:var(--ink2)}
   .warn{background:#fdf6ec;border:1px solid #ecdcc2;border-radius:12px;padding:13px;font-size:.88rem;color:#6b4e28}
   .hide{display:none}
+  .backnav{display:inline-flex;align-items:center;gap:7px;margin:0 0 18px;padding:8px 15px;
+    border:1px solid var(--line);border-radius:999px;background:var(--card);
+    color:var(--ink3);text-decoration:none;font-size:14px;font-weight:600}
+  .backnav:hover,.backnav:focus{color:var(--ink)}
   .srcline{font-size:.8rem;color:var(--ink3);margin:4px 0}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<!-- ÉCRAN D'ACCUEIL -->
 <section id="intro">
-<style>
-.backnav{display:inline-flex;align-items:center;gap:7px;margin:0 0 18px;padding:8px 15px;
- border:1px solid var(--line);border-radius:999px;background:var(--card);
- color:var(--ink3);text-decoration:none;font-size:14px;font-weight:600}
-.backnav:hover,.backnav:focus{color:var(--ink)}
-</style>
-<a class="backnav" href="/">← Toutes les applications</a>
+  <a class="backnav" href="/">&larr; Toutes les applications</a>
   <span class="pill">Présidentielle 2027</span>
   <h1>Quel candidat pense comme vous&nbsp;?</h1>
-  <p class="lede">34 questions sur des mesures réellement proposées, réparties en 16 thèmes. Aucun nom, aucun parti, aucune couleur politique n'apparaît pendant le questionnaire&nbsp;: vous jugez les idées, pas les visages. Les résultats s'affichent à la fin.</p>
+  <p class="lede">46 questions sur des mesures réellement proposées, 14 candidats. Aucun nom, aucun parti, aucune couleur politique n'apparaît pendant le questionnaire&nbsp;: vous jugez les idées, pas les visages. Les résultats s'affichent à la fin.</p>
 
   <div class="card" style="margin:16px 0">
     <p style="margin:0 0 10px"><b>Comment ça marche</b></p>
-    <p class="muted" style="margin:0 0 6px">→ Pour chaque mesure&nbsp;: pour, plutôt pour, plutôt contre, contre — ou sans avis.</p>
-    <p class="muted" style="margin:0 0 6px">→ Cochez «&nbsp;c'est important pour moi&nbsp;» pour qu'une question compte double.</p>
-    <p class="muted" style="margin:0">→ À la fin&nbsp;: votre classement, puis le détail de qui propose quoi.</p>
+    <p class="muted" style="margin:0 0 6px">&rarr; Pour chaque mesure&nbsp;: pour, contre — ou sans avis, si la question ne vous parle pas.</p>
+    <p class="muted" style="margin:0 0 6px">&rarr; Cochez «&nbsp;c'est important pour moi&nbsp;» pour qu'une question compte double.</p>
+    <p class="muted" style="margin:0 0 6px">&rarr; Vos résultats sont consultables dès 15 réponses, sans aller au bout.</p>
+    <p class="muted" style="margin:0">&rarr; À la fin&nbsp;: votre classement, puis le détail de qui propose quoi.</p>
   </div>
 
   <div class="warn">
-    <b>À lire avant de commencer.</b> Les positions ci-dessous sont tirées des programmes et déclarations publiés au 26 décembre 2026. Les programmes évoluent, certaines candidatures peuvent encore changer, et toutes les positions ne sont pas documentées&nbsp;: les questions sans position connue ne sont pas comptées pour le candidat concerné. Ce questionnaire est un point de départ, pas un verdict&nbsp;— vérifiez toujours les programmes officiels.
+    <b>Comment le score est calculé.</b> Deux règles, qui existent pour une raison précise&nbsp;: sans elles, le candidat au programme le plus prudent arrive en tête quelles que soient vos réponses. D'abord, seules les positions <b>tranchées</b> comptent&nbsp;: une position nuancée, ou non documentée, reste visible dans le détail mais ne rapporte rien. Ensuite, le score ne retient que le <b>sens</b> d'une position, pour ou contre, et non son intensité&nbsp;: chez un candidat, «&nbsp;plutôt pour&nbsp;» et «&nbsp;pour&nbsp;» comptent pareil. Votre score est donc simplement la part des mesures sur lesquelles vous tombez d'accord avec lui. Le nombre de positions réellement comparées est affiché à côté de chaque nom&nbsp;— un score calculé sur peu de mesures est moins fiable.
+  </div>
+
+  <div class="warn" style="margin-top:12px">
+    <b>À lire avant de commencer.</b> Positions relevées dans les programmes et déclarations publiés au 31 décembre 2026. Certaines sont nettes, d'autres plus prudentes&nbsp;: la nuance est affichée dans le détail, même si elle ne change pas le calcul. Les programmes évoluent et des candidatures peuvent encore changer d'ici au premier tour, le 11 avril 2027. Ce questionnaire est un point de départ, pas un verdict&nbsp;— vérifiez toujours les programmes officiels.
   </div>
 
   <button class="primary" id="start">Commencer</button>
 </section>
 
-<!-- QUESTIONNAIRE -->
 <section id="quiz" class="hide">
   <div class="qtheme" id="qtheme"></div>
   <div class="bar"><i id="prog"></i></div>
@@ -128,7 +118,7 @@
   <div id="opts"></div>
   <label class="imp"><input type="checkbox" id="imp"> C'est un sujet important pour moi (compte double)</label>
   <div class="nav">
-    <button id="prev">← Précédent</button>
+    <button id="prev">&larr; Précédent</button>
     <button id="skip">Sans avis</button>
   </div>
   <div class="nav" id="earlybox" style="display:none">
@@ -136,494 +126,800 @@
   </div>
 </section>
 
-<!-- RÉSULTATS -->
 <section id="results" class="hide">
   <span class="pill">Vos résultats</span>
   <h1>Votre classement</h1>
   <p class="lede" id="summary"></p>
   <div class="card" id="ranking"></div>
+  <div id="lowbox"></div>
 
   <h2>Le détail, question par question</h2>
-  <p class="muted">Votre réponse est rappelée à côté de chaque mesure, avec la position de chaque candidat et la précision correspondante.</p>
+  <p class="muted">Votre réponse est rappelée à côté de chaque mesure, avec la position de chaque candidat. Les mentions «&nbsp;Nuancé&nbsp;» et «&nbsp;Non documenté&nbsp;» ne sont pas comptées dans le score.</p>
   <div class="card" id="detail"></div>
 
   <button class="primary" id="restart" style="margin-top:20px">Recommencer</button>
 </section>
 
 <footer>
-  <p><b>Candidats couverts</b> (11, déclarés ou investis par leur parti au 26 décembre 2026)&nbsp;: Nathalie Arthaud, Juan Branco et d'autres candidats déclarés ne figurent pas ici faute de positions suffisamment documentées sur ces 34 mesures. François Hollande, pressenti pour le PS, n'est pas déclaré. Marine Tondelier, François Ruffin, Ségolène Royal, Jérôme Guedj, Bernard Cazeneuve, Clémentine Autain et Karim Bouamrane se sont retirés.</p>
-  <p><b>Sources principales</b>&nbsp;: programmes officiels des candidats, comparateur de programmes de la Fondation iFRAP, L'Hémicycle, Public Sénat, LCP, comprendrelapolitique.fr, comparatif2027.fr.</p>
+  <p><b>Les 14 candidats retenus</b> sont ceux qui sont déclarés ou investis par leur parti et dont les positions sont documentées sur une part suffisante de ces 46 mesures. D'autres candidats déclarés n'y figurent pas, faute de positions publiées assez nombreuses pour une comparaison honnête. François Hollande, pressenti pour le Parti socialiste, ne s'est pas déclaré. Marine Tondelier, François Ruffin, Jordan Bardella, Delphine Batho, Ségolène Royal, Jérôme Guedj, Bernard Cazeneuve, Clémentine Autain et Karim Bouamrane se sont retirés.</p>
+  <p><b>Sources.</b> Programmes officiels des candidats&nbsp;; comparateur de programmes de la Fondation iFRAP&nbsp;; L'Hémicycle&nbsp;; Public Sénat&nbsp;; LCP&nbsp;; France-Vote, Repère 2027, Comparatif 2027, Swipe Your President, Isoloir 2027 et Comprendre la politique. Les sites comparateurs présentent eux-mêmes leurs relevés comme une lecture indicative, les programmes 2027 n'étant pas tous arrêtés&nbsp;: en cas de divergence, le programme officiel du candidat a été retenu.</p>
 </footer>
 
 </div>
 
 <script>
 const CANDIDATS = [
-  {id:"mel", nom:"Jean-Luc Mélenchon",      parti:"La France insoumise"},
-  {id:"rou", nom:"Fabien Roussel",          parti:"Parti communiste français"},
-  {id:"glu", nom:"Raphaël Glucksmann",      parti:"Place publique"},
-  {id:"vil", nom:"Dominique de Villepin",   parti:"La France humaniste"},
-  {id:"att", nom:"Gabriel Attal",           parti:"Renaissance"},
-  {id:"phi", nom:"Édouard Philippe",        parti:"Horizons"},
-  {id:"ret", nom:"Bruno Retailleau",        parti:"Les Républicains"},
-  {id:"lis", nom:"David Lisnard",           parti:"Nouvelle Énergie"},
-  {id:"nda", nom:"Nicolas Dupont-Aignan",   parti:"Debout la France"},
-  {id:"lep", nom:"Marine Le Pen",           parti:"Rassemblement national"},
-  {id:"zem", nom:"Éric Zemmour",            parti:"Reconquête"}
+  {id:"art", nom:"Nathalie Arthaud", parti:"Lutte ouvrière"},
+  {id:"mel", nom:"Jean-Luc Mélenchon", parti:"La France insoumise"},
+  {id:"rou", nom:"Fabien Roussel", parti:"Parti communiste français"},
+  {id:"glu", nom:"Raphaël Glucksmann", parti:"Place publique"},
+  {id:"pol", nom:"Natacha Polony", parti:"Nous sommes la France"},
+  {id:"vil", nom:"Dominique de Villepin", parti:"La France humaniste"},
+  {id:"att", nom:"Gabriel Attal", parti:"Renaissance"},
+  {id:"phi", nom:"Édouard Philippe", parti:"Horizons"},
+  {id:"ret", nom:"Bruno Retailleau", parti:"Les Républicains"},
+  {id:"lis", nom:"David Lisnard", parti:"Nouvelle Énergie"},
+  {id:"nda", nom:"Nicolas Dupont-Aignan", parti:"Debout la France"},
+  {id:"ass", nom:"François Asselineau", parti:"Union populaire républicaine"},
+  {id:"lep", nom:"Marine Le Pen", parti:"Rassemblement national"},
+  {id:"zem", nom:"Éric Zemmour", parti:"Reconquête"}
 ];
 
-// p = position (-1 contre … +1 pour, 0 nuancé, null = non documenté)
-// n = précision factuelle affichée dans le détail
 const Q = [
-{t:"Retraites", q:"L'âge légal de départ à la retraite doit être ramené à 62 ans ou moins.", c:{
-  mel:{p: 1,n:"62 ans, puis 60 ans à taux plein après 40 annuités"},
-  rou:{p: 1,n:"60 ans avec 37,5 annuités"},
-  glu:{p: 1,n:"Abrogation de la réforme de 2023, pas d'âge unique, priorité à la pénibilité"},
-  vil:{p: 0,n:"Aucune réforme imposée : concertation d'un an puis référendum en avril 2028"},
-  att:{p: 0,n:"Suppression de l'âge légal, pension liée à la durée de cotisation"},
+{t:"Fiscalité", q:"Il faut rétablir un impôt sur la fortune ou taxer fortement les très grands patrimoines.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:"ISF rétabli, impôt plancher de 2 % au-delà de 100 M€"},
+  rou:{p:1,n:""},
+  glu:{p:1,n:"ISF modifié au-delà de 2 M€, prélèvement exceptionnel de 5 % au-delà de 100 M€"},
+  pol:{p:0.5,n:"Réforme de la fiscalité des très hauts patrimoines, en préservant les actifs productifs"},
+  vil:{p:1,n:"Rétablissement de l'ISF ; « les plus riches doivent contribuer davantage »"},
+  att:{p:-1,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:"Opposé à la taxe Zucman ; flat tax de 25 % sur les revenus du capital"},
+  nda:{p:-0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:0,n:"Flat tax ramenée à 30 %, pas d'ISF annoncé"},
+  zem:{p:-1,n:""}
+}},
+{t:"Retraites", q:"Il faut abroger la réforme de 2023 et revenir à un départ à 62 ans ou moins.", c:{
+  art:{p:1,n:"Retraite à 60 ans, pension au moins égale au dernier salaire"},
+  mel:{p:1,n:"62 ans, puis 60 ans à taux plein après 40 annuités"},
+  rou:{p:1,n:"60 ans avec 37,5 annuités"},
+  glu:{p:1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:"Abrogation de la réforme, mais sortie de la logique d'âge légal au profit d'un régime à points"},
+  att:{p:-1,n:""},
   phi:{p:-1,n:"65 ans et 45 annuités en moins de dix ans"},
   ret:{p:-1,n:"63 ans minimum, taux plein à 65 ans"},
   lis:{p:-1,n:"Âge indexé sur l'espérance de vie"},
-  nda:{p: 1,n:"Retour à 62 ans"},
-  lep:{p: 1,n:"Retour à 62 ans, 60 ans pour les carrières longues (40 à 42 annuités)"},
-  zem:{p:0.5,n:"60 ans pour les carrières longues de 42 annuités"}}},
-
-{t:"Retraites", q:"Une part obligatoire de capitalisation doit compléter le système par répartition.", c:{
-  mel:{p:-1,n:"Défend la répartition intégrale"},
-  rou:{p:-1,n:"Défend la répartition intégrale"},
-  glu:{p:null,n:""},
-  vil:{p:null,n:"Renvoyé au référendum de 2028"},
-  att:{p: 0,n:"Pilier de capitalisation évoqué, modalités non précisées"},
-  phi:{p: 1,n:"Fonds collectif obligatoire, plus généralisation du plan d'épargne-retraite"},
-  ret:{p: 1,n:"25 à 30 % par capitalisation pour les nouveaux entrants"},
-  lis:{p: 1,n:"Un tiers des retraites par capitalisation collective obligatoire, par branche"},
-  nda:{p:null,n:""},
-  lep:{p: 1,n:"Pilier de capitalisation obligatoire d'environ 900 Md€, adossé au Fonds de réserve"},
-  zem:{p:0.5,n:"Capitalisation partielle pour les jeunes actifs"}}},
-
-{t:"Fiscalité", q:"Il faut rétablir un impôt sur la fortune et taxer davantage les très grands patrimoines.", c:{
-  mel:{p: 1,n:"ISF rétabli, impôt plancher de 2 % au-delà de 100 M€, tranche à 90 % au-delà de 400 000 €/an"},
-  rou:{p: 1,n:"ISF progressif rétabli, fin de la flat tax, impôt sur les sociétés progressif"},
-  glu:{p: 1,n:"ISF modifié au-delà de 2 M€, prélèvement exceptionnel de 5 % au-delà de 100 M€"},
-  vil:{p: 1,n:"Rétablissement de l'ISF, suppression des niches fiscales"},
-  att:{p:-1,n:"Aucune hausse d'impôts des ménages, pas d'impôt sur la fortune"},
-  phi:{p:-1,n:"Engagement de ne créer aucun nouvel impôt, flat tax maintenue"},
-  ret:{p:-1,n:"Pas de hausse d'impôts, impôt sur les sociétés ramené à 20 %"},
-  lis:{p:-1,n:"Opposé à la taxe Zucman, flat tax de 25 % sur les revenus du capital"},
-  nda:{p:null,n:""},
-  lep:{p: 0,n:"Flat tax ramenée à 30 %, allègements ciblés, pas d'ISF annoncé"},
-  zem:{p:-1,n:"Flat tax sur tous les revenus du capital, suppression de la CSG"}}},
-
-{t:"Fiscalité", q:"Les droits de succession en ligne directe doivent être supprimés ou fortement allégés.", c:{
-  mel:{p:-1,n:"Taxation à 100 % des héritages au-delà de 12 M€"},
-  rou:{p:null,n:""},
-  glu:{p:-1,n:"Baisse de CSG financée par les successions au-delà de 2 M€"},
-  vil:{p:0.5,n:"Exonération des successions en ligne directe jusqu'à 1 M€"},
-  att:{p:null,n:""},
-  phi:{p:null,n:""},
-  ret:{p:null,n:""},
-  lis:{p: 1,n:"Suppression des droits de succession en ligne directe, sans plafond"},
-  nda:{p:null,n:""},
-  lep:{p:0.5,n:"Suppression des droits de succession en ligne directe pour les familles modestes"},
-  zem:{p: 1,n:"Suppression des droits de succession"}}},
-
-{t:"Immigration", q:"L'immigration légale doit être fortement réduite, avec des quotas.", c:{
-  mel:{p:-1,n:"Abrogation des lois Darmanin, facilitation des visas"},
-  rou:{p:-1,n:"Régularisation de ceux qui travaillent ou étudient"},
-  glu:{p:-1,n:"Accueil digne, ouverture de voies légales de migration"},
+  nda:{p:1,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:"Entre 60 et 62 ans selon l'âge d'entrée dans la vie active"},
+  zem:{p:-1,n:""}
+}},
+{t:"Salaires", q:"L'État doit augmenter fortement le SMIC et imposer des hausses de salaires.", c:{
+  art:{p:1,n:"SMIC à 2 200 € net et indexation sur les prix"},
+  mel:{p:1,n:"SMIC à 1 700 € net et indexation sur l'inflation"},
+  rou:{p:1,n:"SMIC à 1 700 € net, hausse de 5 % de tous les salaires"},
+  glu:{p:1,n:"SMIC à 1 600 € net"},
+  pol:{p:0,n:"Sources divergentes : hausse par décret selon certaines déclarations, baisse des cotisations plutôt que hausse du SMIC selon d'autres"},
+  vil:{p:0.5,n:"Bascule de plus de 200 Md€ de cotisations vers la CSG, pour 6 % de salaire net en plus"},
+  att:{p:-1,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:"120 Md€ de baisse de cotisations pour augmenter les salaires nets"},
+  nda:{p:0.5,n:""},
+  ass:{p:1,n:"Hausse du SMIC de 24 % sur le quinquennat, rendue possible selon lui par la sortie de l'euro"},
+  lep:{p:-0.5,n:"Pas de hausse du SMIC ; TVA sur l'énergie ramenée à 5,5 %"},
+  zem:{p:-0.5,n:""}
+}},
+{t:"Travail", q:"Le RSA et les minima sociaux doivent être conditionnés à une activité ou une formation.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:null,n:""},
   vil:{p:null,n:""},
-  att:{p: 1,n:"Quotas par secteur votés au Parlement tous les deux ans, système à points"},
-  phi:{p: 1,n:"Immigration légale divisée par deux, moratoire sur le regroupement familial"},
-  ret:{p: 1,n:"Système à points inspiré du Canada, quotas fixés par la loi"},
-  lis:{p: 1,n:"Délivrance de titres de séjour divisée par huit, rétention portée à 24 mois"},
-  nda:{p: 1,n:"Immigration zéro nette, sortie de Schengen"},
-  lep:{p: 1,n:"Référendum constitutionnel, expulsions systématiques, fin du regroupement familial"},
-  zem:{p: 1,n:"«&nbsp;Immigration négative&nbsp;», immigration légale plafonnée à 10 000 par an"}}},
-
-{t:"Immigration", q:"Le droit du sol doit être supprimé.", c:{
-  mel:{p:-1,n:"Rétablissement intégral du droit du sol"},
-  rou:{p:null,n:""},
-  glu:{p:-1,n:"Opposé, défend des voies légales et la régularisation au cas par cas"},
+  att:{p:1,n:""},
+  phi:{p:1,n:""},
+  ret:{p:1,n:""},
+  lis:{p:1,n:""},
+  nda:{p:1,n:""},
+  ass:{p:0,n:""},
+  lep:{p:-0.5,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Immigration", q:"Il faut réduire fortement l'immigration légale, avec des quotas annuels contraignants.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:0.5,n:""},
+  vil:{p:null,n:"Refuse de faire de l'immigration l'axe central ; loi de programmation pluriannuelle"},
+  att:{p:0.5,n:""},
+  phi:{p:1,n:"Immigration légale divisée par deux, moratoire sur le regroupement familial"},
+  ret:{p:1,n:"Système à points inspiré du Canada, quotas fixés par la loi"},
+  lis:{p:1,n:"Délivrance de titres de séjour divisée par huit"},
+  nda:{p:1,n:"Immigration zéro nette, sortie de Schengen"},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:"« Immigration négative », plafond de 10 000 entrées par an"}
+}},
+{t:"Sécurité", q:"Il faut instaurer des peines planchers automatiques pour les récidivistes.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:"Police de proximité, 500 magistrats recrutés"},
+  rou:{p:-1,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:1,n:""},
+  vil:{p:0,n:"Peines minimales obligatoires, écartables à titre exceptionnel ; « plus de peine sans exécution »"},
+  att:{p:0,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:1,n:""},
+  lis:{p:1,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:"Peines planchers et fin des réductions de peine"},
+  zem:{p:1,n:""}
+}},
+{t:"Énergie", q:"Il faut construire une nouvelle génération de réacteurs nucléaires.", c:{
+  art:{p:0,n:""},
+  mel:{p:-1,n:"100 % d'énergies renouvelables à l'horizon 2060"},
+  rou:{p:1,n:""},
+  glu:{p:0.5,n:""},
+  pol:{p:1,n:"Relance du programme nucléaire, dont ASTRID, le thorium et la fusion"},
+  vil:{p:0.5,n:"Poursuite des six EPR2, puis évaluation avant les tranches suivantes"},
+  att:{p:1,n:"14 nouveaux réacteurs"},
+  phi:{p:1,n:""},
+  ret:{p:1,n:""},
+  lis:{p:1,n:"EPR de nouvelle génération, mini-réacteurs, prolongation jusqu'à 60 ans"},
+  nda:{p:1,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:"Construction de 14 EPR2"},
+  zem:{p:1,n:""}
+}},
+{t:"Agriculture", q:"Il faut réduire drastiquement les pesticides de synthèse.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:"Sortie des pesticides de synthèse en 5 ans, aide à la conversion bio +30 %"},
+  rou:{p:0.5,n:""},
+  glu:{p:0.5,n:"Aide à la conversion bio +50 %"},
+  pol:{p:null,n:""},
   vil:{p:null,n:""},
-  att:{p:null,n:"Priorité aux quotas et au durcissement du regroupement familial"},
-  phi:{p:-1,n:"Maintien du droit du sol, malgré la réduction de l'immigration légale"},
-  ret:{p: 1,n:"Fin du droit du sol"},
-  lis:{p: 1,n:"Fin du droit du sol automatique"},
-  nda:{p: 1,n:"Fin du droit du sol"},
-  lep:{p: 1,n:"Fin du droit du sol, soumise à référendum"},
-  zem:{p: 1,n:"Fin du droit du sol"}}},
-
-{t:"Immigration", q:"Les travailleurs sans papiers doivent être régularisés.", c:{
-  mel:{p: 1,n:"Régularisation des travailleurs, titre de séjour de dix ans comme référence"},
-  rou:{p: 1,n:"Régularisation de tous les travailleurs sans papiers"},
-  glu:{p: 1,n:"Régularisation au cas par cas, cartes de séjour pluriannuelles"},
-  vil:{p:null,n:""},
-  att:{p:-1,n:"Régularisation réservée à une décision du seul ministre de l'Intérieur ; sanctions contre les employeurs"},
-  phi:{p:-1,n:"Opposé, dans une logique de réduction de moitié de l'immigration légale"},
-  ret:{p:-1,n:"Opposé ; prestations sociales après cinq ans de résidence"},
-  lis:{p:-1,n:"Opposé, demandes d'asile traitées dans les consulats"},
-  nda:{p:-1,n:"Fin de toute régularisation"},
-  lep:{p:-1,n:"Opposée, expulsions systématiques"},
-  zem:{p:-1,n:"Opposé, préférence nationale"}}},
-
-{t:"Immigration", q:"L'aide médicale d'État (AME) pour les sans-papiers doit être supprimée.", c:{
-  mel:{p:-1,n:"Opposé à la suppression"},
-  rou:{p:null,n:""},
-  glu:{p:-1,n:"Opposé à la suppression"},
-  vil:{p:-0.5,n:"Plutôt opposé à la suppression"},
-  att:{p:null,n:""},
-  phi:{p: 0,n:"Pas une suppression mais une transformation en aide médicale d'urgence resserrée"},
-  ret:{p:null,n:""},
-  lis:{p: 1,n:"Suppression de l'AME, remplacée par une aide d'urgence"},
-  nda:{p: 1,n:"Suppression de l'AME"},
-  lep:{p: 1,n:"AME remplacée par une aide médicale d'urgence"},
-  zem:{p: 1,n:"Suppression de l'AME"}}},
-
-{t:"Énergie", q:"Il faut construire de nouveaux réacteurs nucléaires.", c:{
-  mel:{p:-1,n:"100 % d'énergies renouvelables à l'horizon 2060, règle verte dans la Constitution"},
-  rou:{p: 1,n:"EPR2 et petits réacteurs, soutien à ITER, nationalisation de TotalEnergies"},
-  glu:{p: 0,n:"Priorité au doublement des renouvelables, sans sortie annoncée du nucléaire"},
-  vil:{p:null,n:""},
-  att:{p: 1,n:"14 nouveaux réacteurs, part des fossiles ramenée à 30 % d'ici 2035"},
-  phi:{p:null,n:""},
-  ret:{p:0.5,n:"Nucléaire présenté comme la solution principale, «&nbsp;écologie de résultat&nbsp;»"},
-  lis:{p: 1,n:"EPR de nouvelle génération, mini-réacteurs, prolongation des réacteurs jusqu'à 60 ans"},
-  nda:{p:null,n:""},
-  lep:{p: 1,n:"Construction de 14 EPR2"},
-  zem:{p: 1,n:"Nucléaire comme principale solution, refus de l'«&nbsp;écologie punitive&nbsp;»"}}},
-
-{t:"Énergie", q:"L'éolien et le solaire doivent être développés massivement.", c:{
-  mel:{p: 1,n:"100 % renouvelables en 2060, −65 % de gaz à effet de serre d'ici 2033"},
-  rou:{p: 0,n:"Priorité au nucléaire, sans opposition affichée aux renouvelables"},
-  glu:{p: 1,n:"Doublement des renouvelables d'ici 2035, sortie du charbon en 2030"},
-  vil:{p:null,n:""},
-  att:{p:null,n:""},
-  phi:{p:null,n:""},
-  ret:{p:null,n:""},
-  lis:{p:-0.5,n:"Priorité au nucléaire et à l'hydroélectricité"},
-  nda:{p:-1,n:"Arrêt des aides aux éoliennes et aux panneaux solaires"},
-  lep:{p:-1,n:"Suspension du développement de l'éolien"},
-  zem:{p:-1,n:"Opposé, priorité au nucléaire"}}},
-
-{t:"Sécurité", q:"Les peines planchers doivent être rétablies pour les récidivistes.", c:{
-  mel:{p:-1,n:"Police de proximité, 500 magistrats recrutés, légalisation du cannabis"},
-  rou:{p:-1,n:"Opposé aux peines planchers ; 60 000 policiers et gendarmes de proximité"},
-  glu:{p:-1,n:"Alternatives à la prison pour les primo-délinquants, justice réhabilitatrice"},
-  vil:{p: 1,n:"Peines minimales obligatoires, écartables seulement à titre exceptionnel"},
-  att:{p:null,n:"Jugement immédiat des mineurs récidivistes, fin de l'excuse de minorité"},
-  phi:{p: 1,n:"Peines planchers rétablies"},
-  ret:{p: 1,n:"Peines planchers, fin des aménagements de peine pour les récidivistes"},
-  lis:{p: 1,n:"Peines planchers, sanction rapide dès la première infraction"},
-  nda:{p: 1,n:"Peines planchers, 10 000 policiers supplémentaires"},
-  lep:{p: 1,n:"Peines planchers, fin des réductions de peine"},
-  zem:{p: 1,n:"Tolérance zéro, majorité pénale à 16 ans"}}},
-
-{t:"Sécurité", q:"Il faut construire massivement de nouvelles places de prison.", c:{
-  mel:{p:null,n:""},
-  rou:{p:null,n:""},
-  glu:{p:-0.5,n:"Privilégie les alternatives à la prison pour les primo-délinquants"},
-  vil:{p:null,n:""},
-  att:{p:null,n:""},
-  phi:{p: 1,n:"30 000 places pour les courtes peines"},
-  ret:{p: 1,n:"20 000 places supplémentaires"},
-  lis:{p:null,n:""},
-  nda:{p: 1,n:"15 000 places supplémentaires"},
-  lep:{p: 1,n:"85 000 places de prison"},
-  zem:{p: 1,n:"Construction massive, tolérance zéro"}}},
-
-{t:"Institutions", q:"Il faut changer de République (VIᵉ République, assemblée constituante).", c:{
-  mel:{p: 1,n:"VIᵉ République par assemblée constituante, droit de vote à 16 ans"},
-  rou:{p: 1,n:"Assemblée constituante, suppression du Sénat, pouvoir recentré sur l'Assemblée"},
-  glu:{p: 1,n:"Référendum sur une VIᵉ République"},
-  vil:{p:null,n:"Référendums réguliers et droit de vote à 16 ans, sans changement de République annoncé"},
-  att:{p:-1,n:"Maintien de la Vᵉ République"},
-  phi:{p:-1,n:"Pas de VIᵉ République ; dissolution puis trois référendums"},
-  ret:{p:-1,n:"Maintien de la Vᵉ République, pas d'assemblée constituante"},
-  lis:{p:null,n:"Décentralisation et référendum sur la réforme institutionnelle"},
-  nda:{p:-1,n:"Vᵉ République renforcée, 500 députés, deux mandats présidentiels maximum"},
-  lep:{p:null,n:""},
-  zem:{p: 1,n:"VIᵉ République fortement présidentielle"}}},
-
-{t:"Institutions", q:"Un référendum d'initiative citoyenne (RIC) doit être instauré.", c:{
-  mel:{p: 1,n:"RIC dans le cadre d'une VIᵉ République"},
-  rou:{p: 1,n:"Favorable au RIC"},
-  glu:{p:null,n:""},
-  vil:{p: 1,n:"Référendums réguliers, déclenchables par les citoyens"},
-  att:{p:null,n:""},
-  phi:{p: 0,n:"Trois référendums promis, mais pas de RIC"},
-  ret:{p:null,n:""},
-  lis:{p: 1,n:"Élargissement du référendum de l'article 11 et RIC promis"},
-  nda:{p:null,n:""},
-  lep:{p: 1,n:"Favorable au RIC"},
-  zem:{p:null,n:""}}},
-
-{t:"Institutions", q:"Les députés doivent être élus à la proportionnelle intégrale.", c:{
-  mel:{p: 1,n:"Proportionnelle intégrale"},
-  rou:{p: 1,n:"Proportionnelle intégrale"},
-  glu:{p: 1,n:"Proportionnelle intégrale"},
-  vil:{p:null,n:""},
-  att:{p: 0,n:"Dose de proportionnelle d'environ 15 %"},
-  phi:{p:null,n:""},
-  ret:{p:null,n:""},
-  lis:{p:null,n:""},
-  nda:{p:null,n:""},
-  lep:{p: 1,n:"Favorable à la proportionnelle"},
-  zem:{p:null,n:""}}},
-
-{t:"Europe", q:"La France doit organiser un référendum sur son appartenance à l'Union européenne, voire en sortir.", c:{
-  mel:{p: 0,n:"Désobéissance aux traités si nécessaire, sans sortie de l'UE"},
-  rou:{p:-1,n:"Europe sociale, maintien de l'euro avec réforme de la BCE"},
-  glu:{p:-1,n:"Étape fédérale, défense européenne commune, emprunts communs"},
-  vil:{p:null,n:""},
-  att:{p:-1,n:"Europe souveraine et compétitive, emprunts communs de défense"},
-  phi:{p:-1,n:"Europe puissante et souveraine, Schengen maintenu avec contrôles renforcés"},
-  ret:{p:-1,n:"Europe des nations, primauté du droit national, sans sortie"},
-  lis:{p:-1,n:"Réformer l'UE sans la quitter, via un nouveau traité ; sortie de la CEDH en dernier recours"},
-  nda:{p: 1,n:"Référendum puis sortie de l'UE, arrêt de la contribution au budget européen"},
-  lep:{p:-0.5,n:"Europe des nations, baisse de la contribution française, sortie du marché européen de l'électricité"},
-  zem:{p: 1,n:"Suppression de la Commission européenne, sortie de l'UE ou réécriture complète des traités"}}},
-
-{t:"Défense", q:"La France doit quitter le commandement intégré de l'OTAN.", c:{
-  mel:{p: 1,n:"Sortie du commandement intégré, «&nbsp;non-alignement coopératif&nbsp;»"},
-  rou:{p: 1,n:"Sortie du commandement intégré, ratification du traité d'interdiction des armes nucléaires"},
-  glu:{p:-1,n:"Très favorable à l'OTAN et à une défense européenne intégrée"},
-  vil:{p: 0,n:"Prendre ses distances avec Washington, sans sortie annoncée"},
-  att:{p:-1,n:"Alliance étroite avec les États-Unis et l'OTAN maintenue"},
-  phi:{p:-1,n:"Reste dans l'OTAN, y compris le commandement intégré ; Ukraine dans l'OTAN"},
-  ret:{p:-0.5,n:"Reste dans l'OTAN, réserves sur l'adhésion de l'Ukraine"},
-  lis:{p:-1,n:"Rester dans l'OTAN, budget de défense porté à 3-3,5 % du PIB"},
-  nda:{p: 1,n:"Non-alignement, sortie de l'OTAN"},
-  lep:{p: 0,n:"Prendre ses distances avec Washington, sans sortie du commandement annoncée"},
-  zem:{p: 0,n:"Prendre ses distances avec Washington, souveraineté nationale d'abord"}}},
-
-{t:"Défense", q:"Le soutien militaire à l'Ukraine doit être maintenu à un niveau élevé.", c:{
-  mel:{p:-1,n:"Dénonce le rôle de l'OTAN, appelle à la négociation plutôt qu'au soutien militaire"},
-  rou:{p: 0,n:"Appelle à un cessez-le-feu, veut annuler les hausses prévues du budget de défense"},
-  glu:{p: 1,n:"Aide militaire accrue, fonds européen de défense de 500 Md€ par emprunt commun"},
-  vil:{p: 0,n:"Soutien humanitaire, distance avec Washington, priorité à la médiation"},
-  att:{p: 1,n:"Soutien militaire, sanctions, garanties de sécurité ; l'Ukraine a vocation à rejoindre l'OTAN"},
-  phi:{p: 1,n:"Soutien financier et opérationnel ; Ukraine dans l'OTAN et arrimée à l'UE"},
-  ret:{p: 1,n:"Soutien affirmé, premier déplacement de candidat en Ukraine en mai 2026"},
-  lis:{p: 1,n:"Soutien ferme à l'Ukraine"},
+  att:{p:-0.5,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:"Suppression du principe de précaution, simplification de la loi sur l'eau"},
+  nda:{p:-0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:"Défense de l'élevage intensif face aux normes européennes"}
+}},
+{t:"Europe", q:"Il faut rejeter les accords de libre-échange du type UE-Mercosur.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:1,n:""},
+  pol:{p:0.5,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:0,n:""},
+  ret:{p:1,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Défense", q:"Il faut continuer à soutenir militairement l'Ukraine face à la Russie.", c:{
+  art:{p:-0.5,n:""},
+  mel:{p:-0.5,n:""},
+  rou:{p:-0.5,n:"Appelle à un cessez-le-feu, veut annuler les hausses du budget de défense"},
+  glu:{p:1,n:"Aide militaire accrue, fonds européen de défense de 500 Md€"},
+  pol:{p:0.5,n:""},
+  vil:{p:1,n:""},
+  att:{p:1,n:""},
+  phi:{p:1,n:""},
+  ret:{p:1,n:"Premier déplacement de candidat en Ukraine, en mai 2026"},
+  lis:{p:0.5,n:""},
   nda:{p:-1,n:"Fin de l'aide à l'Ukraine"},
-  lep:{p: 0,n:"Condamne la guerre mais privilégie la paix et le dialogue ; opposée à l'adhésion à l'OTAN et à l'UE"},
-  zem:{p: 0,n:"Prendre ses distances avec Washington, priorité à la souveraineté nationale"}}},
-
-{t:"Défense", q:"Il faut construire une défense européenne intégrée (armée commune, financement commun).", c:{
-  mel:{p:-1,n:"Refuse une armée européenne ; accords de défense bilatéraux seulement"},
-  rou:{p:-1,n:"Rejette l'Europe fédérale et la mutualisation militaire"},
-  glu:{p: 1,n:"Défense européenne intégrée, fonds de 500 Md€ financé par emprunt commun"},
+  ass:{p:-1,n:""},
+  lep:{p:0.5,n:""},
+  zem:{p:-0.5,n:""}
+}},
+{t:"Institutions", q:"Il faut instaurer un référendum d'initiative citoyenne sur tous les sujets.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:""},
+  rou:{p:0.5,n:""},
+  glu:{p:0,n:""},
+  pol:{p:1,n:""},
+  vil:{p:0.5,n:"Référendums réguliers, déclenchables par les citoyens ; droit de vote à 16 ans"},
+  att:{p:0,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:0.5,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:0.5,n:""},
+  zem:{p:0.5,n:""}
+}},
+{t:"Santé", q:"Il faut augmenter fortement le budget de l'hôpital public et le nombre de soignants.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:"+20 Md€ pour l'hôpital public"},
+  rou:{p:1,n:""},
+  glu:{p:1,n:"50 000 soignants en cinq ans"},
+  pol:{p:0.5,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:-0.5,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:"Arrêt des fermetures de lits, suppression des ARS"},
+  zem:{p:1,n:""}
+}},
+{t:"Fin de vie", q:"L'aide active à mourir, strictement encadrée, doit être légalisée.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:1,n:""},
+  phi:{p:0,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:-1,n:""},
+  ass:{p:0,n:""},
+  lep:{p:-1,n:"A annoncé voter contre et réclame un référendum"},
+  zem:{p:-1,n:""}
+}},
+{t:"Éducation", q:"L'uniforme ou une tenue unique doit être généralisé à l'école.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:0.5,n:""},
   vil:{p:null,n:""},
-  att:{p: 0,n:"Préférence européenne dans la commande publique de défense, mais décision nucléaire non partagée"},
-  phi:{p: 0,n:"Priorité à l'OTAN et aux capacités nationales ; armée européenne jugée irréaliste"},
-  ret:{p:null,n:""},
-  lis:{p:-1,n:"Refuse une armée européenne commune ; reste dans l'OTAN"},
-  nda:{p:-1,n:"Indépendance nationale, refus de la mutualisation"},
-  lep:{p:-1,n:"Capacités nationales, pas de mutualisation"},
-  zem:{p:-1,n:"Souveraineté nationale d'abord"}}},
-
-{t:"Salaires", q:"Le SMIC doit être porté à environ 1 700 € net.", c:{
-  mel:{p: 1,n:"SMIC à 1 700 € net et indexation des salaires sur l'inflation"},
-  rou:{p: 1,n:"SMIC à 1 700 € net, hausse de 5 % de tous les salaires, échelle mobile rétablie"},
-  glu:{p:0.5,n:"SMIC à 1 600 € net"},
-  vil:{p: 0,n:"Bascule de cotisations vers la CSG pour augmenter les salaires nets"},
-  att:{p: 0,n:"Baisse de cotisations plutôt que hausse du SMIC"},
-  phi:{p:null,n:"Montant non précisé"},
-  ret:{p:null,n:""},
-  lis:{p: 0,n:"120 Md€ de baisse de cotisations pour augmenter les salaires nets"},
-  nda:{p:null,n:"Suppression de la TVA sur 50 produits de première nécessité"},
-  lep:{p:-1,n:"Pas de hausse du SMIC ; TVA sur l'énergie ramenée à 5,5 %"},
-  zem:{p:null,n:"CSG sur les revenus du travail ramenée de 9,2 % à 2,5 %"}}},
-
-{t:"Dépense publique", q:"Il faut réaliser des économies massives sur la dépense publique (plus de 100 Md€).", c:{
-  mel:{p:-1,n:"Refuse l'austérité ; +20 Md€ pour l'hôpital public, gratuité de l'éducation"},
-  rou:{p:-1,n:"Refuse l'austérité ; recrutements massifs dans la santé et l'éducation"},
-  glu:{p: 0,n:"Audit de la dépense publique avant tout nouvel investissement ; plan écologique de 200 Md€"},
-  vil:{p: 0,n:"Déficit maintenu sous 3 %, suppression des niches, sans objectif d'économies chiffré comparable"},
-  att:{p: 1,n:"150 Md€ d'économies sur le quinquennat"},
-  phi:{p: 1,n:"150 Md€ d'ici 2032, 250 000 postes de fonctionnaires en moins, règle d'or budgétaire"},
-  ret:{p: 1,n:"197 Md€ d'économies"},
-  lis:{p: 1,n:"Au moins 200 Md€ d'ici 2032"},
-  nda:{p: 1,n:"140 Md€ d'ici 2032"},
-  lep:{p: 1,n:"140 Md€ d'ici 2032"},
-  zem:{p: 1,n:"280 Md€ d'économies"}}},
-
-{t:"Laïcité", q:"Le port du voile doit être interdit dans tout l'espace public.", c:{
-  mel:{p:-1,n:"Laïcité de l'État ; opposé à l'encadrement des pratiques religieuses dans la rue"},
-  rou:{p:null,n:""},
-  glu:{p:-1,n:"Laïcité stricte de 1905, mais opposé à l'interdiction dans l'espace public"},
-  vil:{p: 0,n:"S'oppose à l'extension des interdictions, alors que son programme évoque une interdiction pour les mineures"},
-  att:{p: 0,n:"A interdit l'abaya à l'école ; veut interdire le voile aux mineures de moins de 15 ans"},
-  phi:{p:-1,n:"Appliquer la loi de 1905 telle quelle ; une interdiction dans le sport serait contraire à la laïcité"},
-  ret:{p: 1,n:"Ligne dure sur le voile, y compris dans le sport et l'espace scolaire élargi"},
-  lis:{p:null,n:"Défend l'assimilation des nouveaux arrivants"},
-  nda:{p:null,n:""},
-  lep:{p: 1,n:"Interdiction du voile dans l'espace public, soumise à référendum"},
-  zem:{p: 1,n:"Interdiction du voile et des signes religieux dans l'espace public"}}},
-
-{t:"Santé", q:"Les soins doivent être remboursés à 100 % par la Sécurité sociale.", c:{
-  mel:{p: 1,n:"Remboursement à 100 %, fin des dépassements d'honoraires, +20 Md€ pour l'hôpital"},
-  rou:{p: 1,n:"Remboursement à 100 %, nationalisation des Ehpad"},
-  glu:{p:null,n:"50 000 soignants en cinq ans, fin de la tarification à l'activité"},
-  vil:{p:null,n:""},
-  att:{p:null,n:"4 000 médecins à diplôme étranger, service d'accès aux soins dans chaque région"},
-  phi:{p:null,n:"30 % de médecins formés en plus, plan hôpital de 5 Md€"},
-  ret:{p:-1,n:"Renforcement de la médecine libérale par l'incitation"},
-  lis:{p:null,n:"Suppression des ARS, maisons de santé pluridisciplinaires, accès direct aux paramédicaux"},
-  nda:{p:null,n:"Défense de la médecine libérale, service médical national pour les déserts"},
-  lep:{p:null,n:"Arrêt des fermetures de lits, suppression des ARS, plan d'urgence de 20 Md€"},
-  zem:{p:-1,n:"Privatisation partielle de l'hôpital public non urgent"}}},
-
-{t:"Fin de vie", q:"L'aide active à mourir doit être légalisée.", c:{
-  mel:{p:null,n:""},
-  rou:{p:null,n:""},
-  glu:{p:null,n:""},
-  vil:{p: 1,n:"Favorable à la légalisation de l'aide à mourir"},
-  att:{p:null,n:""},
-  phi:{p:null,n:""},
-  ret:{p:-1,n:"Opposé à l'euthanasie"},
-  lis:{p:-1,n:"Opposé au suicide assisté"},
-  nda:{p:-1,n:"Opposé à l'euthanasie"},
-  lep:{p:-1,n:"A annoncé voter contre l'aide à mourir et réclame un référendum"},
-  zem:{p:null,n:""}}},
-
+  att:{p:1,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:1,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:0,n:""},
+  lep:{p:1,n:"Uniforme obligatoire en primaire et au collège"},
+  zem:{p:1,n:""}
+}},
 {t:"Logement", q:"L'encadrement des loyers doit être généralisé à tout le territoire.", c:{
-  mel:{p: 1,n:"Encadrement des loyers généralisé et garantie universelle des loyers"},
-  rou:{p: 1,n:"Encadrement et blocage des loyers, étendu à toutes les communes"},
-  glu:{p:0.5,n:"Encadrement dans les villes de plus de 50 000 habitants"},
+  art:{p:null,n:""},
+  mel:{p:1,n:"Encadrement généralisé et garantie universelle des loyers"},
+  rou:{p:1,n:"Encadrement et blocage des loyers"},
+  glu:{p:0.5,n:""},
+  pol:{p:1,n:"Système national de points pour déterminer le loyer"},
   vil:{p:null,n:""},
-  att:{p: 0,n:"Encadrement limité aux zones tendues ; priorité au statut du bailleur privé et à Visale étendue"},
-  phi:{p:null,n:"Priorité au «&nbsp;choc de l'offre&nbsp;» : 500 000 logements par an"},
+  att:{p:0,n:""},
+  phi:{p:null,n:""},
   ret:{p:-1,n:"Fin de l'encadrement des loyers"},
   lis:{p:null,n:""},
   nda:{p:null,n:""},
+  ass:{p:null,n:""},
   lep:{p:null,n:""},
-  zem:{p:null,n:""}}},
-
-{t:"Logement", q:"La loi SRU, qui impose des quotas de logements sociaux aux communes, doit être abrogée.", c:{
-  mel:{p:-1,n:"Seuil SRU relevé à 30 % de logements sociaux par commune"},
-  rou:{p:-1,n:"«&nbsp;Loi SRU 2&nbsp;», seuil porté à 30 %"},
-  glu:{p:-0.5,n:"150 000 logements sociaux agréés par an"},
+  zem:{p:null,n:""}
+}},
+{t:"Laïcité", q:"Le port du voile doit être interdit dans tout l'espace public.", c:{
+  art:{p:null,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:null,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:-1,n:""},
+  vil:{p:0,n:"S'oppose à l'extension des interdictions, alors que son programme évoque les mineures"},
+  att:{p:0,n:"A interdit l'abaya à l'école ; vise le voile pour les mineures de moins de 15 ans"},
+  phi:{p:-1,n:"Appliquer la loi de 1905 telle quelle"},
+  ret:{p:1,n:""},
+  lis:{p:null,n:""},
+  nda:{p:null,n:""},
+  ass:{p:null,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Fiscalité", q:"Il faut poursuivre la baisse des impôts de production et des charges des entreprises.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-1,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:1,n:"Baisse des impôts de production, dans une logique de réindustrialisation"},
   vil:{p:null,n:""},
+  att:{p:1,n:""},
+  phi:{p:1,n:""},
+  ret:{p:1,n:"Impôt sur les sociétés ramené à 20 %"},
+  lis:{p:1,n:"Suppression de la C3S et de la CVAE"},
+  nda:{p:0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Retraites", q:"Une part obligatoire de capitalisation doit compléter le système par répartition.", c:{
+  art:{p:-1,n:"Défend la répartition, financée par le patronat"},
+  mel:{p:-1,n:""},
+  rou:{p:-1,n:""},
+  glu:{p:null,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0,n:"Trois étages obligatoires, régime à points sans âge légal, référendum en avril 2028"},
+  att:{p:0,n:""},
+  phi:{p:1,n:"Fonds collectif obligatoire, plus généralisation du plan d'épargne-retraite"},
+  ret:{p:1,n:"25 à 30 % par capitalisation pour les nouveaux entrants"},
+  lis:{p:1,n:"Un tiers des retraites par capitalisation collective obligatoire"},
+  nda:{p:0.5,n:"Maintien à 62 ans et 9 mois, plus une capitalisation publique"},
+  ass:{p:null,n:""},
+  lep:{p:1,n:"Pilier obligatoire d'environ 900 Md€, adossé au Fonds de réserve"},
+  zem:{p:0.5,n:""}
+}},
+{t:"Travail", q:"Il faut réduire le temps de travail (semaine de 32 heures ou de quatre jours).", c:{
+  art:{p:1,n:"Répartition du travail entre tous sans perte de salaire, interdiction des licenciements"},
+  mel:{p:1,n:"Rétablir effectivement les 35 heures, sixième semaine de congés"},
+  rou:{p:1,n:""},
+  glu:{p:0,n:""},
+  pol:{p:-1,n:""},
+  vil:{p:null,n:""},
+  att:{p:-1,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:""},
+  nda:{p:-0.5,n:""},
+  ass:{p:0,n:""},
+  lep:{p:-0.5,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Immigration", q:"Le droit du sol doit être restreint pour l'acquisition de la nationalité.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-1,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:-0.5,n:"Attachement affirmé au droit du sol"},
+  att:{p:0.5,n:""},
+  phi:{p:0.5,n:"Maintien du droit du sol, malgré la réduction de l'immigration légale"},
+  ret:{p:1,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Sécurité", q:"Il faut légaliser ou dépénaliser la consommation de cannabis.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:""},
+  rou:{p:0.5,n:""},
+  glu:{p:0.5,n:""},
+  pol:{p:0.5,n:""},
+  vil:{p:null,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:""},
+  nda:{p:-1,n:""},
+  ass:{p:-0.5,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Énergie", q:"Il faut accélérer massivement le déploiement de l'éolien et du solaire.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:""},
+  rou:{p:0,n:""},
+  glu:{p:1,n:"Doublement des renouvelables d'ici 2035, sortie du charbon en 2030"},
+  pol:{p:-1,n:"Opposée à l'accélération de l'éolien ; priorité au nucléaire et à l'hydraulique public"},
+  vil:{p:null,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:-1,n:"Arrêt des aides aux éoliennes et aux panneaux solaires"},
+  ass:{p:-0.5,n:""},
+  lep:{p:-1,n:"Suspension du développement de l'éolien"},
+  zem:{p:-1,n:""}
+}},
+{t:"Agriculture", q:"Des prix planchers doivent garantir le revenu des agriculteurs.", c:{
+  art:{p:null,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:"Prix planchers couvrant les coûts de production"},
+  glu:{p:1,n:""},
+  pol:{p:0.5,n:"Agriculture paysanne souveraine et rémunératrice pour les producteurs"},
+  vil:{p:null,n:""},
+  att:{p:0,n:""},
+  phi:{p:0,n:""},
+  ret:{p:0,n:""},
+  lis:{p:null,n:""},
+  nda:{p:1,n:""},
+  ass:{p:null,n:""},
+  lep:{p:0,n:"Plan d'urgence pour les exploitations, PAC réformée"},
+  zem:{p:0,n:""}
+}},
+{t:"Europe", q:"Il faut approfondir l'intégration européenne : budget commun, décisions à la majorité, défense intégrée.", c:{
+  art:{p:-0.5,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:1,n:"Défense européenne intégrée, fonds de 500 Md€ par emprunt commun"},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:"Conseil de sécurité européen à cinq États, agence européenne d'innovation de défense"},
+  att:{p:1,n:""},
+  phi:{p:1,n:""},
+  ret:{p:-0.5,n:""},
+  lis:{p:-0.5,n:"Refuse une armée européenne commune"},
+  nda:{p:-1,n:""},
+  ass:{p:-1,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Défense", q:"La France doit quitter le commandement intégré de l'OTAN.", c:{
+  art:{p:0.5,n:""},
+  mel:{p:1,n:"« Non-alignement coopératif »"},
+  rou:{p:1,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:-0.5,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:-1,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-0.5,n:""},
+  lis:{p:-1,n:"Rester dans l'OTAN, budget de défense porté à 3-3,5 % du PIB"},
+  nda:{p:1,n:""},
+  ass:{p:1,n:"Sortie de l'OTAN par l'article 13 du traité de l'Atlantique nord"},
+  lep:{p:0.5,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Institutions", q:"Les députés doivent être élus à la proportionnelle intégrale.", c:{
+  art:{p:0.5,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:1,n:""},
+  pol:{p:1,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0,n:"Dose de proportionnelle d'environ 15 %"},
+  phi:{p:-0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:0,n:""},
+  ass:{p:0,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Santé", q:"Il faut réguler la liberté d'installation des médecins pour combler les déserts médicaux.", c:{
+  art:{p:0.5,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:0.5,n:""},
+  pol:{p:1,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:-0.5,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:0.5,n:""},
+  ass:{p:0,n:""},
+  lep:{p:0,n:""},
+  zem:{p:-0.5,n:""}
+}},
+{t:"Éducation", q:"Il faut mettre fin au collège unique et permettre une orientation professionnelle plus précoce.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:0.5,n:""},
+  vil:{p:-1,n:""},
+  att:{p:0.5,n:"A instauré les groupes de niveau comme Premier ministre"},
+  phi:{p:0,n:""},
+  ret:{p:1,n:"Examen d'entrée en sixième, groupes de niveau, fin du passage automatique"},
+  lis:{p:0.5,n:""},
+  nda:{p:0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:"Orientation vers le professionnel dès la quatrième, retour des filières"}
+}},
+{t:"Logement", q:"L'État doit lancer un grand plan public de logements sociaux.", c:{
+  art:{p:null,n:""},
+  mel:{p:1,n:"200 000 logements publics par an, réquisition des logements vacants"},
+  rou:{p:1,n:"200 000 par an dont 60 000 très sociaux"},
+  glu:{p:1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:"500 000 logements par an, banque publique du logement, coopératives de logement social"},
+  att:{p:0,n:""},
+  phi:{p:0,n:""},
+  ret:{p:0,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:0,n:""},
+  ass:{p:null,n:""},
+  lep:{p:-1,n:"Abrogation de la loi SRU, logement social réservé en priorité aux Français"},
+  zem:{p:-1,n:""}
+}},
+{t:"Fiscalité", q:"Il faut protéger l'industrie par des droits de douane et une préférence nationale dans la commande publique.", c:{
+  art:{p:-1,n:"Rejette le protectionnisme au nom de l'unité des travailleurs"},
+  mel:{p:1,n:"Protectionnisme solidaire, relocalisations"},
+  rou:{p:0.5,n:""},
+  glu:{p:0,n:""},
+  pol:{p:0.5,n:"« État d'urgence de la production », commande publique orientée vers la production française"},
+  vil:{p:0.5,n:""},
+  att:{p:-0.5,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:0.5,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Immigration", q:"Il faut régulariser les travailleurs sans papiers des métiers en tension.", c:{
+  art:{p:1,n:"« À bas les barbelés, les traques, les expulsions »"},
+  mel:{p:1,n:"Titre de séjour de dix ans comme référence"},
+  rou:{p:1,n:""},
+  glu:{p:1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:""},
+  nda:{p:-1,n:""},
+  ass:{p:-1,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Sécurité", q:"Le contrôle des forces de l'ordre doit être confié à une autorité indépendante.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:0.5,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:-1,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:-0.5,n:""},
+  ass:{p:0,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Énergie", q:"Les objectifs climatiques doivent primer, même au prix de contraintes fortes.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:"Règle verte inscrite dans la Constitution, −65 % d'émissions d'ici 2033"},
+  rou:{p:0,n:""},
+  glu:{p:0.5,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0,n:""},
+  phi:{p:0,n:""},
+  ret:{p:-0.5,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:-1,n:""},
+  ass:{p:-0.5,n:""},
+  lep:{p:-1,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Europe", q:"La France doit pouvoir déroger au droit européen contraire à ses intérêts nationaux.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:null,n:""},
+  att:{p:-1,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:1,n:""},
+  lis:{p:1,n:"Sortie de la CEDH envisagée en dernier recours"},
+  nda:{p:1,n:""},
+  ass:{p:1,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Défense", q:"Il faut augmenter fortement le budget de la défense, quitte à réduire d'autres dépenses.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-0.5,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:0.5,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:1,n:""},
+  ret:{p:1,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:0.5,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Institutions", q:"Il faut changer de République et réduire fortement les pouvoirs du président.", c:{
+  art:{p:0,n:""},
+  mel:{p:1,n:"VIe République par assemblée constituante"},
+  rou:{p:1,n:"Assemblée constituante, suppression du Sénat"},
+  glu:{p:0,n:""},
+  pol:{p:-1,n:""},
+  vil:{p:-0.5,n:""},
+  att:{p:-0.5,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-0.5,n:""},
+  nda:{p:-0.5,n:""},
+  ass:{p:-0.5,n:""},
+  lep:{p:-0.5,n:""},
+  zem:{p:-1,n:"Favorable à une VIe République, mais fortement présidentielle"}
+}},
+{t:"Santé", q:"Les soins doivent être remboursés à 100 % par la Sécurité sociale, en remplaçant les complémentaires.", c:{
+  art:{p:1,n:""},
+  mel:{p:1,n:""},
+  rou:{p:1,n:""},
+  glu:{p:0,n:""},
+  pol:{p:null,n:""},
+  vil:{p:null,n:""},
+  att:{p:-1,n:""},
+  phi:{p:0,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:""},
+  nda:{p:0.5,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:0,n:""},
+  zem:{p:-1,n:""}
+}},
+{t:"Éducation", q:"Les établissements doivent devenir autonomes et recruter eux-mêmes leurs enseignants.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-1,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:0.5,n:""},
+  vil:{p:null,n:""},
+  att:{p:0.5,n:""},
+  phi:{p:1,n:"Autonomie sur les horaires, le recrutement et le projet d'établissement"},
+  ret:{p:1,n:"1 000 établissements publics autonomes d'ici 2032"},
+  lis:{p:1,n:"Autonomie des chefs d'établissement, chèque éducation, fin de la carte scolaire"},
+  nda:{p:-0.5,n:""},
+  ass:{p:0,n:""},
+  lep:{p:-0.5,n:""},
+  zem:{p:0.5,n:""}
+}},
+{t:"Logement", q:"Les normes de construction et les contraintes énergétiques sur les logements doivent être fortement allégées.", c:{
+  art:{p:null,n:""},
+  mel:{p:-0.5,n:""},
+  rou:{p:null,n:""},
+  glu:{p:-1,n:"Fin des passoires énergétiques en location d'ici 2028"},
+  pol:{p:0.5,n:""},
+  vil:{p:-0.5,n:"Rénovation thermique érigée en priorité budgétaire nationale"},
+  att:{p:0.5,n:""},
+  phi:{p:0.5,n:""},
+  ret:{p:0.5,n:""},
+  lis:{p:1,n:"Suppression du DPE, assouplissement du ZAN"},
+  nda:{p:1,n:""},
+  ass:{p:null,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Fiscalité", q:"Les droits de succession en ligne directe doivent être supprimés ou fortement allégés.", c:{
+  art:{p:null,n:""},
+  mel:{p:-1,n:"Taxation à 100 % des héritages au-delà de 12 M€"},
+  rou:{p:null,n:""},
+  glu:{p:-1,n:"Baisse de CSG financée par les successions au-delà de 2 M€"},
+  pol:{p:-0.5,n:"Veut au contraire alourdir l'impôt sur les gros héritages"},
+  vil:{p:0.5,n:"Exonération en ligne directe jusqu'à 1 M€"},
   att:{p:null,n:""},
   phi:{p:null,n:""},
   ret:{p:null,n:""},
-  lis:{p:0.5,n:"Réforme de la SRU : quotas globaux remplacés par des objectifs sur les constructions neuves, gestion du logement social transférée aux communes"},
+  lis:{p:1,n:"Suppression sans plafond"},
   nda:{p:null,n:""},
-  lep:{p: 1,n:"Abrogation de la loi SRU et des amendes, priorité nationale pour le logement social"},
-  zem:{p:null,n:"Préférence nationale pour les HLM"}}},
-
-{t:"Logement", q:"Les normes de construction et les contraintes énergétiques sur les logements doivent être fortement allégées.", c:{
-  mel:{p:-0.5,n:"Plan public de rénovation plutôt qu'allègement des normes"},
-  rou:{p:null,n:"Rénovation énergétique de tous les logements d'ici 2040"},
-  glu:{p:-1,n:"Fin des passoires énergétiques en location d'ici 2028"},
+  ass:{p:null,n:""},
+  lep:{p:0.5,n:"Suppression pour les familles modestes"},
+  zem:{p:1,n:"Suppression des droits de succession"}
+}},
+{t:"Immigration", q:"Les prestations sociales non contributives doivent être réservées aux Français.", c:{
+  art:{p:-1,n:"S'oppose à la préférence nationale, y compris dans le logement social"},
+  mel:{p:-1,n:""},
+  rou:{p:-1,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:-0.5,n:""},
+  vil:{p:-1,n:"Opposé à la préférence nationale"},
+  att:{p:-0.5,n:""},
+  phi:{p:-0.5,n:""},
+  ret:{p:0.5,n:""},
+  lis:{p:0.5,n:""},
+  nda:{p:1,n:""},
+  ass:{p:-0.5,n:""},
+  lep:{p:1,n:"Priorité nationale, y compris pour le logement social"},
+  zem:{p:1,n:""}
+}},
+{t:"Sécurité", q:"L'excuse de minorité doit être supprimée pour les mineurs récidivistes.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
+  rou:{p:-0.5,n:""},
+  glu:{p:-0.5,n:""},
+  pol:{p:null,n:""},
   vil:{p:null,n:""},
-  att:{p:0.5,n:"Simplification des normes de construction, soutien au prêt à taux zéro en zones tendues"},
-  phi:{p:0.5,n:"Délais de permis réduits de 40 %"},
-  ret:{p:0.5,n:"Permis de construire en 3 mois maximum, TVA à 5,5 % sur la construction neuve"},
-  lis:{p: 1,n:"Suppression du DPE, débureaucratisation des normes, assouplissement du ZAN"},
-  nda:{p: 1,n:"Fin des normes environnementales jugées excessives sur la construction"},
-  lep:{p: 1,n:"Fin des interdictions de location liées au DPE, suppression de l'objectif ZAN"},
-  zem:{p: 1,n:"Fin des normes énergétiques contraignantes, simplification maximale des permis"}}},
-
-{t:"Logement", q:"L'État doit lancer un grand plan public de construction de logements sociaux (environ 200 000 par an).", c:{
-  mel:{p: 1,n:"400 000 logements abordables par an dont 200 000 publics, réquisition des logements vacants"},
-  rou:{p: 1,n:"200 000 logements sociaux par an dont 60 000 très sociaux, interdiction de la vente de HLM"},
-  glu:{p: 1,n:"150 000 logements sociaux agréés par an, réquisition des logements vacants depuis 3 ans"},
-  vil:{p:null,n:""},
-  att:{p: 0,n:"Loi de programmation pluriannuelle du logement, mobilisation des bailleurs privés"},
-  phi:{p: 0,n:"500 000 logements par an, tous statuts confondus, par le «&nbsp;choc de l'offre&nbsp;»"},
-  ret:{p: 0,n:"400 000 logements par an, par la construction privée et la baisse de la TVA"},
-  lis:{p:-0.5,n:"Gestion du logement social transférée aux communes, libération du foncier public"},
-  nda:{p: 0,n:"400 000 logements par an, par l'allègement des normes"},
-  lep:{p:-1,n:"Abrogation de la SRU, logement social réservé en priorité aux Français"},
-  zem:{p:-1,n:"Préférence nationale pour les HLM, fin de l'hébergement d'urgence pour les sans-papiers"}}},
-
-{t:"Agriculture", q:"La France doit refuser l'accord commercial UE-Mercosur.", c:{
-  mel:{p: 1,n:"Opposition ferme au Mercosur et au CETA"},
-  rou:{p:null,n:"Priorité aux prix planchers et au refus des fermes-usines"},
-  glu:{p: 1,n:"Opposition aux accords commerciaux sans clause sociale et environnementale"},
-  vil:{p:null,n:""},
-  att:{p: 1,n:"Opposition au Mercosur sans clause miroir environnementale"},
-  phi:{p: 1,n:"Opposition au Mercosur en l'état, réciprocité dans les accords commerciaux"},
-  ret:{p: 1,n:"Opposition aux accords sans réciprocité, défense du modèle agricole français"},
-  lis:{p:null,n:""},
-  nda:{p: 1,n:"Fin du Mercosur en l'état"},
-  lep:{p: 1,n:"Refus des accords sans clause miroir, protectionnisme agricole européen renforcé"},
-  zem:{p: 1,n:"Fin du Mercosur et de tout accord sans réciprocité totale"}}},
-
-{t:"Agriculture", q:"Des prix planchers doivent garantir le revenu des agriculteurs.", c:{
-  mel:{p: 1,n:"Prix planchers, aide à la conversion bio +30 %"},
-  rou:{p: 1,n:"Prix planchers couvrant les coûts de production, nationalisation partielle de la grande distribution"},
-  glu:{p: 1,n:"Prix planchers, soutien aux fermes familiales"},
-  vil:{p:null,n:""},
-  att:{p: 0,n:"Pacte agricole européen révisé, label HVE renforcé, plan protéines végétales"},
-  phi:{p: 0,n:"Réciprocité commerciale et soutien à la transmission des exploitations"},
-  ret:{p: 0,n:"Simplification des normes, revalorisation des retraites agricoles, plan anti-prédateurs"},
-  lis:{p:null,n:""},
-  nda:{p: 1,n:"Prix planchers garantis, défense du modèle paysan"},
-  lep:{p: 0,n:"Plan d'urgence pour les exploitations en difficulté, PAC réformée, élevage extensif soutenu"},
-  zem:{p: 0,n:"Protectionnisme total, défense de l'élevage intensif"}}},
-
-{t:"Agriculture", q:"Il faut sortir des pesticides de synthèse et soutenir massivement l'agriculture biologique.", c:{
-  mel:{p: 1,n:"Sortie des pesticides de synthèse en 5 ans, aide à la conversion bio +30 %, fin des méga-bassines"},
-  rou:{p: 1,n:"Sortie des pesticides en 5 ans, soutien à l'agriculture paysanne"},
-  glu:{p: 1,n:"Aide à la conversion bio +50 %, plan de reforestation"},
-  vil:{p:null,n:""},
-  att:{p: 0,n:"Label HVE renforcé et plan protéines, mais jachères rendues exploitables"},
-  phi:{p:null,n:""},
-  ret:{p:-0.5,n:"Simplification des normes agricoles, plan anti-prédateurs"},
-  lis:{p:-1,n:"Suppression du principe de précaution, simplification de la loi sur l'eau"},
-  nda:{p:-0.5,n:"Simplification des normes agricoles"},
-  lep:{p:null,n:"Refus des clauses jugées contraignantes, soutien à l'élevage extensif"},
-  zem:{p:-1,n:"Défense de l'élevage intensif face aux normes européennes"}}},
-
+  att:{p:1,n:"Jugement immédiat des mineurs récidivistes, fin de l'excuse de minorité"},
+  phi:{p:0.5,n:""},
+  ret:{p:1,n:""},
+  lis:{p:1,n:""},
+  nda:{p:1,n:""},
+  ass:{p:0.5,n:""},
+  lep:{p:1,n:""},
+  zem:{p:1,n:""}
+}},
+{t:"Europe", q:"La France doit sortir de l'Union européenne ou de la zone euro.", c:{
+  art:{p:-0.5,n:""},
+  mel:{p:-0.5,n:"Désobéissance aux traités si nécessaire, sans sortie de l'UE"},
+  rou:{p:-0.5,n:""},
+  glu:{p:-1,n:""},
+  pol:{p:-1,n:""},
+  vil:{p:-1,n:""},
+  att:{p:-1,n:""},
+  phi:{p:-1,n:""},
+  ret:{p:-1,n:""},
+  lis:{p:-1,n:""},
+  nda:{p:1,n:"Référendum puis sortie de l'UE, arrêt de la contribution au budget européen"},
+  ass:{p:1,n:"Frexit par l'article 50 : sortie de l'Union européenne, de l'euro et de l'OTAN, cœur du programme"},
+  lep:{p:-0.5,n:"Europe des nations, baisse de la contribution française, sans sortie"},
+  zem:{p:-0.5,n:""}
+}},
 {t:"Éducation", q:"Il faut recruter massivement des enseignants pour réduire le nombre d'élèves par classe.", c:{
-  mel:{p: 1,n:"160 000 enseignants recrutés, 19 élèves par classe en fin de quinquennat"},
-  rou:{p: 1,n:"90 000 personnels recrutés pour l'Éducation nationale"},
-  glu:{p: 1,n:"Classes allégées dans un plan de sauvetage de l'école publique"},
-  vil:{p: 0,n:"Budget sanctuarisé et +20 % de dépense par élève en dix ans, sans objectif de recrutement"},
-  att:{p: 0,n:"Moins de 20 élèves par classe en primaire grâce à la baisse démographique, sans recrutements"},
-  phi:{p:-0.5,n:"Recrutements confiés à l'autonomie des établissements ; 250 000 postes de fonctionnaires en moins"},
-  ret:{p: 0,n:"Priorité à la sélection et à l'autonomie plutôt qu'aux effectifs"},
-  lis:{p:-0.5,n:"Recrutements décidés par les chefs d'établissement, pas par l'État"},
+  art:{p:1,n:""},
+  mel:{p:1,n:"160 000 enseignants recrutés, 19 élèves par classe"},
+  rou:{p:1,n:"90 000 personnels recrutés"},
+  glu:{p:1,n:""},
+  pol:{p:1,n:"Moins d'élèves par classe, revalorisation de 20 %"},
+  vil:{p:0,n:"Budget sanctuarisé, +10 % pour les métiers pédagogiques"},
+  att:{p:0,n:""},
+  phi:{p:-0.5,n:"Recrutements confiés aux établissements ; 250 000 postes de fonctionnaires en moins"},
+  ret:{p:0,n:""},
+  lis:{p:-0.5,n:""},
   nda:{p:null,n:""},
-  lep:{p:null,n:"Priorité au français, aux maths et à l'histoire ; suppression du Pacte enseignant"},
-  zem:{p: 0,n:"50 000 AESH recrutés, pas d'enseignants supplémentaires"}}},
-
-{t:"Éducation", q:"Il faut trier davantage les élèves par niveau (groupes de niveau, examen d'entrée en sixième, fin du collège unique).", c:{
-  mel:{p:null,n:"Priorité aux effectifs réduits et à l'école publique dans chaque commune"},
+  ass:{p:null,n:""},
+  lep:{p:null,n:""},
+  zem:{p:0,n:""}
+}},
+{t:"Immigration", q:"L'aide médicale d'État pour les sans-papiers doit être supprimée.", c:{
+  art:{p:-1,n:""},
+  mel:{p:-1,n:""},
   rou:{p:null,n:""},
-  glu:{p:null,n:"Mixité sociale appliquée aussi à l'enseignement privé"},
-  vil:{p:null,n:""},
-  att:{p:0.5,n:"A instauré les groupes de niveau comme Premier ministre ; évaluations dès le CP"},
-  phi:{p:null,n:"Autonomie des établissements, réforme du brevet, apprentissage dès 15 ans"},
-  ret:{p: 1,n:"Examen d'entrée en sixième, groupes de niveau, fin du passage automatique"},
-  lis:{p: 1,n:"Collège unique «&nbsp;cassé&nbsp;» au profit de groupes de niveau, certificat de fin de primaire"},
-  nda:{p:null,n:""},
-  lep:{p: 0,n:"Retour des séries au bac, recentrage sur les fondamentaux"},
-  zem:{p: 1,n:"Fin du collège unique, orientation vers le professionnel dès la quatrième, retour des filières au lycée"}}},
-
+  glu:{p:-1,n:""},
+  pol:{p:null,n:""},
+  vil:{p:-0.5,n:""},
+  att:{p:null,n:""},
+  phi:{p:0,n:"Transformation en aide médicale d'urgence resserrée plutôt que suppression"},
+  ret:{p:null,n:""},
+  lis:{p:1,n:""},
+  nda:{p:1,n:""},
+  ass:{p:null,n:""},
+  lep:{p:1,n:"Remplacement par une aide médicale d'urgence"},
+  zem:{p:1,n:""}
+}},
 {t:"Éducation", q:"Parcoursup doit être supprimé.", c:{
+  art:{p:null,n:""},
   mel:{p:null,n:""},
-  rou:{p: 1,n:"Suppression de Parcoursup, allocation étudiante"},
-  glu:{p: 1,n:"Remplacement de Parcoursup"},
+  rou:{p:1,n:""},
+  glu:{p:1,n:""},
+  pol:{p:-1,n:""},
   vil:{p:null,n:""},
   att:{p:null,n:""},
   phi:{p:-1,n:"Améliorer Parcoursup sans le supprimer"},
   ret:{p:null,n:""},
   lis:{p:null,n:""},
-  nda:{p: 1,n:"Suppression de Parcoursup"},
+  nda:{p:1,n:""},
+  ass:{p:null,n:""},
   lep:{p:null,n:""},
-  zem:{p:null,n:""}}}
+  zem:{p:null,n:""}
+}}
 ];
 
 const CHOIX = [
-  {lab:"Pour",           v: 1},
-  {lab:"Plutôt pour",    v: 0.5},
-  {lab:"Plutôt contre",  v:-0.5},
-  {lab:"Contre",         v:-1}
+  {lab:"Pour",   v: 1},
+  {lab:"Contre", v:-1}
 ];
+
+// Seules les positions tranchées (|p| >= 0.5) entrent dans le score.
+const TRANCHEE = p => p !== null && p !== undefined && Math.abs(p) >= 0.5;
+// Le score ne retient que le SENS de la position, pas son intensité : sans cela,
+// une position « plutôt pour » rapporterait mécaniquement 12,5 points de plus
+// qu'une position « pour » face à un électeur quelconque, et le candidat au
+// programme le plus prudent finirait en tête quelles que soient les réponses.
+const SENS = p => p > 0 ? 1 : -1;
+// Part minimale des questions répondues qu'un candidat doit couvrir pour être classé.
+const COUVERTURE_MIN = 0.5;
+// Et un plancher absolu : en dessous, le score est trop sensible au hasard.
+const COMPARAISONS_MIN = 8;
 
 let i = 0;
 const rep = Q.map(()=>({v:null, imp:false}));
@@ -635,7 +931,7 @@ function render(){
   const q = Q[i];
   $("#qtheme").textContent = q.t;
   $("#counter").textContent = `Question ${i+1} sur ${Q.length}`;
-  $("#prog").style.width = ((i)/Q.length*100)+"%";
+  $("#prog").style.width = (i/Q.length*100)+"%";
   $("#qtext").innerHTML = q.q;
   $("#imp").checked = rep[i].imp;
   const box = $("#opts"); box.innerHTML = "";
@@ -648,20 +944,18 @@ function render(){
   });
   $("#prev").style.visibility = i===0 ? "hidden" : "visible";
   const faites = rep.filter(r=>r.v!==null).length;
-  $("#earlybox").style.display = faites >= 8 ? "flex" : "none";
+  $("#earlybox").style.display = faites >= 15 ? "flex" : "none";
   $("#early").textContent = `Voir mes résultats maintenant (${faites} réponses)`;
 }
 
-function next(){
-  if(i < Q.length-1){ i++; render(); } else { results(); }
-}
+function next(){ if(i < Q.length-1){ i++; render(); } else { results(); } }
 
-$("#start").onclick = ()=>{ show("quiz"); render(); };
-$("#prev").onclick  = ()=>{ if(i>0){ i--; render(); } };
-$("#skip").onclick  = ()=>{ rep[i].v = null; rep[i].imp = false; next(); };
-$("#early").onclick = ()=>{ results(); };
+$("#start").onclick   = ()=>{ show("quiz"); render(); };
+$("#prev").onclick    = ()=>{ if(i>0){ i--; render(); } };
+$("#skip").onclick    = ()=>{ rep[i].v = null; rep[i].imp = false; next(); };
+$("#early").onclick   = ()=>{ results(); };
 $("#restart").onclick = ()=>{ i=0; rep.forEach(r=>{r.v=null;r.imp=false;}); show("intro"); };
-$("#imp").onchange = ()=>{ rep[i].imp = $("#imp").checked; };
+$("#imp").onchange    = ()=>{ rep[i].imp = $("#imp").checked; };
 
 function tagFor(p){
   if(p===null || p===undefined) return ['t-nd','Non documenté'];
@@ -679,42 +973,57 @@ function labUser(v){
 function results(){
   $("#prog").style.width = "100%";
   const sc = {};
-  CANDIDATS.forEach(c => sc[c.id] = {pts:0, max:0, docs:0});
+  CANDIDATS.forEach(c => sc[c.id] = {pts:0, max:0, n:0});
+  let poidsTotal = 0;
 
   Q.forEach((q, qi)=>{
     const r = rep[qi];
     if(r.v === null) return;
     const w = r.imp ? 2 : 1;
+    poidsTotal += w;
     CANDIDATS.forEach(c=>{
       const p = q.c[c.id] ? q.c[c.id].p : null;
-      if(p === null || p === undefined) return;
-      sc[c.id].pts += (1 - Math.abs(r.v - p)/2) * w;
+      if(!TRANCHEE(p)) return;              // nuancé ou non documenté : non compté
+      sc[c.id].pts += (1 - Math.abs(r.v - SENS(p))/2) * w;
       sc[c.id].max += w;
-      sc[c.id].docs++;
+      sc[c.id].n++;
     });
   });
 
   const answered = rep.filter(r=>r.v!==null).length;
-  const out = CANDIDATS.map(c=>({
+  const tous = CANDIDATS.map(c=>({
     ...c,
     pct: sc[c.id].max > 0 ? Math.round(sc[c.id].pts / sc[c.id].max * 100) : null,
-    docs: sc[c.id].docs
-  })).filter(c=>c.pct!==null).sort((a,b)=>b.pct-a.pct);
+    n: sc[c.id].n,
+    couv: poidsTotal > 0 ? sc[c.id].max / poidsTotal : 0
+  })).filter(c=>c.pct!==null);
+
+  const classes = tous.filter(c=>(c.couv >= COUVERTURE_MIN && c.n >= COMPARAISONS_MIN)).sort((a,b)=>b.pct-a.pct);
+  const faibles = tous.filter(c=>!(c.couv >= COUVERTURE_MIN && c.n >= COMPARAISONS_MIN)).sort((a,b)=>b.pct-a.pct);
 
   $("#summary").textContent = answered === 0
     ? "Vous n'avez répondu à aucune question : relancez le questionnaire pour obtenir un classement."
-    : `Calculé sur ${answered} question${answered>1?'s':''} répondue${answered>1?'s':''}. Le pourcentage mesure la proximité entre vos réponses et les positions documentées de chaque candidat — il ne tient compte que des mesures sur lesquelles sa position est connue.`;
+    : `Calculé sur ${answered} question${answered>1?'s':''} répondue${answered>1?'s':''}. Le pourcentage ne porte que sur les mesures où le candidat a une position tranchée — leur nombre est indiqué sous chaque nom.`;
 
-  $("#ranking").innerHTML = out.map((c,n)=>`
+  $("#ranking").innerHTML = classes.map((c,n)=>`
     <div class="row">
       <div class="rank">${n+1}</div>
       <div class="who">
         <b>${c.nom}</b>
-        <span>${c.parti} · ${c.docs} position${c.docs>1?'s':''} comparée${c.docs>1?'s':''}</span>
+        <span>${c.parti} · ${c.n} position${c.n>1?'s':''} comparée${c.n>1?'s':''}</span>
         <div class="meter"><i style="width:${c.pct}%"></i></div>
       </div>
       <div class="pct">${c.pct}%</div>
     </div>`).join("");
+
+  $("#lowbox").innerHTML = faibles.length === 0 ? "" :
+    `<h2>Comparaison insuffisante</h2>
+     <p class="muted">Trop peu de positions tranchées sur les questions auxquelles vous avez répondu pour que le score soit comparable aux autres.</p>
+     <div class="card">` + faibles.map(c=>`
+      <div class="row">
+        <div class="who"><b>${c.nom}</b><span>${c.parti} · ${c.n} position${c.n>1?'s':''} seulement</span></div>
+        <div class="pct" style="color:var(--ink3)">${c.pct}%</div>
+      </div>`).join("") + `</div>`;
 
   $("#detail").innerHTML = Q.map((q,qi)=>{
     const lignes = CANDIDATS.map(c=>{
